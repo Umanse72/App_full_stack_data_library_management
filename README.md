@@ -2,9 +2,9 @@
 
 Objectif : Créer une application web pour gérer les livres, les membres et les emprunts d'une bibliothèque.
 
-Il s'agit ici d'un projet individuel réalisé au cours de ma dernière année d'école d'ingénieurs.
-La finalité de ce projet consiste à faire une application web orientée data pour se familiariser avec le Python appliqué aux sites web.
-(Le site n'est pas complet dans ce Git, car il manque l'aspect visuel et la conformité des accès aux livres après authentification.)
+Il s'agit ici d'un projet individuel réalisé au cours de ma dernière année d'école d'ingénieurs. <br>
+La finalité de ce projet consiste à faire une application web orientée data pour se familiariser avec le Python appliqué aux sites web. <br>
+(Le site n'est pas complet dans ce Git, car il manque l'aspect visuel et la conformité des accès aux livres après authentification.) <br>
 
 
 #### Fonctionnalités principales :
